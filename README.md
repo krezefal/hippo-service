@@ -1,4 +1,4 @@
-# Medication CRUD RESTful API Service
+# HIPPO - Medication CRUD RESTful API Service
 
 ## Intro
 
